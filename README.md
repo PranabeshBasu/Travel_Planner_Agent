@@ -26,4 +26,4 @@ Travel Planner Agent is an intelligent AI-powered chatbot built to streamline an
 
 - Engaging AI conversations enhance the user experience.
 
-- Complete travel management — from planning to booking and beyond.
+- Complete travel management - from planning to booking and beyond.
